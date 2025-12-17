@@ -1,0 +1,264 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Sabbir Theme",
+  "type": "dark",
+
+  "colors": {
+    // ============================================
+    // EDITOR COLORS
+    // ============================================
+    "editor.background": "#131318",
+    "editor.foreground": "#eef0f5",
+    "editor.lineHighlightBackground": "#22232b",
+    "editor.selectionBackground": "#5a5c69",
+    "editor.selectionHighlightBackground": "#fffb0080",
+    "editorCursor.foreground": "#ffffff",
+    "editorWhitespace.foreground": "#7a6c6c",
+    "editorLineNumber.foreground": "#78797c",
+    "editorLineNumber.activeForeground": "#ffffff",
+    "editorIndentGuide.background1": "#413f3f",
+    "editorIndentGuide.activeBackground1": "#787d94",
+
+    // ============================================
+    // SIDEBAR & ACTIVITY BAR
+    // ============================================
+    "sideBar.background": "#131318",
+    "sideBar.border": "#42424d",
+    "sideBar.foreground": "#c5c6c9",
+    "sideBarTitle.foreground": "#c5c6c9",
+    "sideBarSectionHeader.background": "#09090e",
+    "activityBar.background": "#222224",
+    "activityBar.foreground": "#CDD6F4",
+    "activityBar.inactiveForeground": "#b4b7ca",
+    "activityBarBadge.background": "#2dabff",
+    "activityBarBadge.foreground": "#11111B",
+
+    // ============================================
+    // TITLE BAR & TABS
+    // ============================================
+    "titleBar.activeBackground": "#11111B",
+    "titleBar.activeForeground": "#CDD6F4",
+    "titleBar.inactiveBackground": "#11111B",
+    "tab.activeBackground": "#000000",
+    "tab.activeForeground": "#b3bacf",
+    "tab.inactiveBackground": "#171722",
+    "tab.inactiveForeground": "#9b9da7",
+    "tab.border": "#11111B",
+    "tab.activeBorderTop": "#2e91d3",
+
+    // ============================================
+    // STATUS BAR
+    // ============================================
+    "statusBar.background": "#11111B",
+    "statusBar.foreground": "#CDD6F4",
+    "statusBar.debuggingBackground": "#FAB387",
+    "statusBar.noFolderBackground": "#1E1E2E",
+
+    // ============================================
+    // INPUT & DROPDOWNS
+    // ============================================
+    "input.background": "#1E1E2E",
+    "input.foreground": "#CDD6F4",
+    "input.border": "#45475A",
+    "input.placeholderForeground": "#6C7086",
+    "dropdown.background": "#1E1E2E",
+    "dropdown.border": "#45475A",
+
+    // ============================================
+    // BUTTONS
+    // ============================================
+    "button.background": "#89B4FA",
+    "button.foreground": "#11111B",
+    "button.hoverBackground": "#74C7EC",
+
+    // ============================================
+    // LISTS & TREES
+    // ============================================
+    "list.activeSelectionBackground": "#45475A",
+    "list.activeSelectionForeground": "#CDD6F4",
+    "list.hoverBackground": "#313244",
+    "list.focusBackground": "#45475A",
+
+    // ============================================
+    // TERMINAL
+    // ============================================
+    "terminal.background": "#1E1E2E",
+    "terminal.foreground": "#CDD6F4",
+    "terminal.ansiBlack": "#45475A",
+    "terminal.ansiRed": "#F38BA8",
+    "terminal.ansiGreen": "#A6E3A1",
+    "terminal.ansiYellow": "#F9E2AF",
+    "terminal.ansiBlue": "#89B4FA",
+    "terminal.ansiMagenta": "#F5C2E7",
+    "terminal.ansiCyan": "#94E2D5",
+    "terminal.ansiWhite": "#BAC2DE",
+
+    // ============================================
+    // SCROLLBAR
+    // ============================================
+    "scrollbar.shadow": "#11111B",
+    "scrollbarSlider.background": "#45475A80",
+    "scrollbarSlider.hoverBackground": "#6C708680",
+    "scrollbarSlider.activeBackground": "#6C7086"
+  },
+
+  "tokenColors": [
+    // ============================================
+    // COMMENTS
+    // ============================================
+    {
+      "name": "Comments",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#7f7f80",
+        "fontStyle": "italic"
+      }
+    },
+
+    // ============================================
+    // STRINGS
+    // ============================================
+    {
+      "name": "Strings",
+      "scope": ["string", "string.quoted"],
+      "settings": {
+        "foreground": "#8ac785"
+      }
+    },
+
+    // ============================================
+    // KEYWORDS
+    // ============================================
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#bc91f0"
+      }
+    },
+
+    // ============================================
+    // FUNCTIONS
+    // ============================================
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#f09175"
+      }
+    },
+
+    // ============================================
+    // VARIABLES
+    // ============================================
+    {
+      "name": "Variables",
+      "scope": ["variable", "variable.other"],
+      "settings": {
+        "foreground": "#71b1fa"
+      }
+    },
+
+    // ============================================
+    // CONSTANTS & NUMBERS
+    // ============================================
+    {
+      "name": "Constants",
+      "scope": ["constant", "constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#42b9fd"
+      }
+    },
+
+    // ============================================
+    // CLASSES & TYPES
+    // ============================================
+    {
+      "name": "Classes and Types",
+      "scope": [
+        "entity.name.class",
+        "entity.name.type",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#a3fafd"
+      }
+    },
+
+    // ============================================
+    // OPERATORS
+    // ============================================
+    {
+      "name": "Operators",
+      "scope": ["keyword.operator"],
+      "settings": {
+        "foreground": "#ffffff"
+      }
+    },
+
+    // ============================================
+    // PUNCTUATION
+    // ============================================
+    {
+      "name": "Punctuation",
+      "scope": ["punctuation"],
+      "settings": {
+        "foreground": "#8ac785"
+      }
+    },
+
+    // ============================================
+    // HTML/JSX TAGS
+    // ============================================
+    {
+      "name": "HTML Tags",
+      "scope": ["entity.name.tag", "punctuation.definition.tag"],
+      "settings": {
+        "foreground": "#e97f7f"
+      }
+    },
+
+    // ============================================
+    // HTML/JSX ATTRIBUTES
+    // ============================================
+    {
+      "name": "HTML Attributes",
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#f8dd84"
+      }
+    },
+
+    // ============================================
+    // CSS PROPERTIES
+    // ============================================
+    {
+      "name": "CSS Properties",
+      "scope": ["support.type.property-name.css"],
+      "settings": {
+        "foreground": "#fa8989"
+      }
+    },
+
+    // ============================================
+    // JSON KEYS
+    // ============================================
+    {
+      "name": "JSON Keys",
+      "scope": ["support.type.property-name.json"],
+      "settings": {
+        "foreground": "#ffffff"
+      }
+    }
+  ]
+}
